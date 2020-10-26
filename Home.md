@@ -1,7 +1,5 @@
 ## Sign Up ##
 
-<br>
-
 * Sign up for new users
   * Artist name
   * Email
@@ -11,35 +9,35 @@
 
 * Sign in for returning users
 
-* Create a demo user to demo the site
-
-## Artist Page ##
+* Create demo user
 
 <br>
+
+## Artist Page ##
 
 * Create artist page form
   * Song upload
   * Track artwork image upload
-> * Artist image upload
-> * Track lyrics
-> * Track description
-> * Track lyrics
-> * Track credits
+  * Artist image upload
+  * Track lyrics
+  * Track description
+  * Track lyrics
+  * Track credits
 
 * Published artist page
   * Audio player
   * Download
 
-## Search for Artists / Music ##
-
 <br>
+
+## Search for Artists / Music ##
 
 * Display list of artist and songs based on search query 
    * Offer genre options?
 
-## Homepage ##
-
 <br>
+
+## Homepage ##
 
 * Recommendations 
    * Mark the task as complete/incomplete
