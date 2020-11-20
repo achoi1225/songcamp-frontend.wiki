@@ -1,7 +1,7 @@
 | Path | HTTP Verb | Meaning| 
 |------|-----------|--------|
-| /api/users/ | POST | Create a new user and insert into our users table, logs in the user |
-| /api/users/token/ | POST | Upon successful login create a token, saves the user token to the local storage, redirect to the home page|
+| /api/users/ | POST | Create a new user 
+| /api/users/token/ | POST | Upon successful login create a token, attach user token to cookie, redirect to the home page|
 | /api/artists/:userId/ | GET | Get data for one artist |
 | /api/fans/:userId/ | GET | Get data for one fan (BONUS) |
 | /api/albums | GET | Get ALL albums |
