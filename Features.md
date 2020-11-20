@@ -4,10 +4,11 @@
   * Artist name
   * Email
   * Password
-  * Genre
-  * Fan or Artist?
+  * Bio
+  * Image Url
+  * Add a fan signup?
 
-* Sign in for returning users
+* Log in for returning users
 
 * Create demo user
 
@@ -17,16 +18,12 @@
 
 * Create artist page form
   * Song upload
-  * Track artwork image upload
+  * Album artwork image upload
   * Artist image upload
-  * Track lyrics
-  * Track description
-  * Track lyrics
-  * Track credits
+  * Album description
+  * Album credits
 
-* Published artist page
-  * Audio player
-  * Download
+* Published artist page (includes details above)
 
 <br>
 
@@ -36,14 +33,5 @@
    * Offer genre options?
 
 <br>
-
-## Homepage ##
-
-* Recommendations 
-   * Mark the task as complete/incomplete
-   * Edit the due date
-   * Move task to a different list
-* New and Noteworthy ?
-
 
 
